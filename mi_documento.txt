@@ -1,0 +1,14 @@
+DOCUMENTO DE ESPECIFICACIONES TÉCNICAS - PROYECTO DELTA
+
+1. Descripción General:
+El Proyecto Delta es un sistema de sincronización automatizada de datos industriales desarrollado en Python. Utiliza colas de mensajes para asegurar que no se pierda información durante picos de tráfico.
+
+2. Procedimiento de Despliegue del Módulo de Integración:
+Para desplegar el módulo de integración en producción, se deben seguir obligatoriamente estos pasos:
+Paso 1: Detener el servicio previo ejecutando el script 'stop_service.sh'.
+Paso 2: Compilar los nuevos contenedores Docker con el comando 'docker-compose build --no-cache'.
+Paso 3: Levantar el entorno usando 'docker-compose up -d'.
+Paso 4: Verificar los logs del sistema asegurando que aparezca el código de estado 'INIT_OK_200'.
+
+3. Contacto de Soporte:
+En caso de fallo crítico en el Paso 2, contactar inmediatamente con el equipo de infraestructura en el correo soporte-delta@empresa.local o abrir un ticket prioritario en el canal de Slack #infra-ops.
